@@ -20,3 +20,5 @@ assets.logo: media/Rocksmith 2014/logo.png
 assets.screenshot: media/Rocksmith 2014/screenshot.jpg
 assets.background: media/Rocksmith 2014/background.jpg
 assets.video: media/Rocksmith 2014/video.mp4
+tags:
+  instrument

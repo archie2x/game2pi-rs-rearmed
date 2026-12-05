@@ -1,0 +1,4 @@
+[submodule "source"]
+	path = source
+	url = https://github.com/archie2x-upstream/rs-rearmed.git
+	branch = game2pi

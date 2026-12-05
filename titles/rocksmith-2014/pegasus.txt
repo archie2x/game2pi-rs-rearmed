@@ -1,0 +1,22 @@
+# Rocksmith 2014 in Pegasus. make install copies this to game2pi's Pegasus
+# metafiles as "Rocksmith 2014.metadata.pegasus.txt". ES-DE had no art for it;
+# the art in media/Rocksmith 2014/ there was copied once from the game's Steam
+# store page. Art of our own in art/ (Pegasus names) replaces it. The
+# collection line puts the game in GAMES (its launch line is set in
+# game2pi.metadata.pegasus.txt). Lists are one item per line.
+
+collection: GAMES
+
+game: Rocksmith 2014
+file: /srv/GAMES/Rocksmith 2014.game/Rocksmith 2014.game
+developer: Ubisoft San Francisco
+publisher: Ubisoft
+genre: Music
+players: 1-2
+release: 2013-10-22
+description: Play guitar or bass and start your musical journey with Rocksmith 2014 Remastered. Plug a real guitar or bass in with the Real Tone Cable and learn at your own rhythm: songs, lessons, Session Mode and Guitarcade.
+assets.boxFront: media/Rocksmith 2014/boxFront.jpg
+assets.logo: media/Rocksmith 2014/logo.png
+assets.screenshot: media/Rocksmith 2014/screenshot.jpg
+assets.background: media/Rocksmith 2014/background.jpg
+assets.video: media/Rocksmith 2014/video.mp4

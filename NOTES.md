@@ -210,7 +210,9 @@ shims/linux/rs_cdlc.c, was never committed. Now:
   of the binary I played under ES-DE (sha256 859d442e…), which was
   linux-arm64 plus the then-uncommitted file.
 - tools/build.py does what the spike scripts did. The target tables and the
-  thunks it generates were byte-identical to the spike's.
+  thunks it generates were byte-identical to the spike's, and its first build
+  matched the played binary in everything but debug information (build
+  paths): .text, .rodata and .data identical. Installed as f0f00d8c.
 - Title folder: /srv/GAMES/Rocksmith 2014.game. Decided with me: the game's
   data (6.5 GB) lives in game/ inside it, written to by the game, and custom
   songs are dropped into game/dlc. Profiles in $SAVES/steam-userdata
